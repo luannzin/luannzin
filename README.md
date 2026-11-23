@@ -5,13 +5,14 @@ I'm a front-end engineer at [Loopscape](https://loopscape.com.br), where since 2
 On the side, I build open source tools for problems I keep running into, and a couple of games:
 
 - [Deskline](https://github.com/luannzin/deskline): remote desktop with no server to run. Paste a code, they accept, you see and control their screen.
-- [Sightline](https://sightline.luannzin.com): you share your screen and get a link. Whoever opens it watches live, in the browser, with sound.
-- [echo](https://useecho.dev): the note taker that learns with you.
+- [Sightline](https://github.com/luannzin/sightline): you share your screen and get a link. Whoever opens it watches live, in the browser, with sound.
+- [Hostline](https://github.com/luannzin/hostline): your localhost as a link. Run it with a port, and whoever opens the link gets that port in their browser, straight from your machine.
+- [echo](https://github.com/luannzin/echo): the note taker that learns with you.
 - [better-intl](https://github.com/luannzin/better-intl): typed, file-based i18n for Next.js.
 - [PartyLine](https://github.com/luannzin/partyline): a party game show in your terminal. Friends join over LAN or the internet with an invite code.
 - [LanPet](https://github.com/luannzin/lanpet): a pixel pet that lives on your desktop and meets your coworkers' pets over the LAN.
 
-Writing: [Art from a seed](https://www.luannzin.com/writing/art-from-a-seed) · [Frame by frame](https://www.luannzin.com/writing/frame-by-frame)
+Writing: [Your screen as a link](https://www.luannzin.com/writing/your-screen-as-a-link) · [No server to run](https://www.luannzin.com/writing/no-server-to-run) · [Frame by frame](https://www.luannzin.com/writing/frame-by-frame) · [Art from a seed](https://www.luannzin.com/writing/art-from-a-seed)
 
 The landscape on top grows from a random seed, with the same code that draws the pictures on my posts.
 
