@@ -2,7 +2,9 @@
 
 I'm a front-end engineer at [Loopscape](https://loopscape.com.br), where since 2023 I've been building ERPs and multi-tenant platforms with React and Next.js. It's software people spend their whole workday in, so a button that doesn't look clickable isn't a small detail there. It's friction, all day.
 
-On the side, I build open source tools for problems I keep running into, and a couple of games:
+On the side, I'm building [axopromo](https://axopromo.com): the day's supermarket deals in Jaú, my city, in one feed. Every discount is measured against that product's own price history in that store, not against the "was" price printed beside it.
+
+I also build open source tools for problems I keep running into, and a couple of games:
 
 - [Deskline](https://github.com/luannzin/deskline): remote desktop with no server to run. Paste a code, they accept, you see and control their screen.
 - [Sightline](https://github.com/luannzin/sightline): you share your screen and get a link. Whoever opens it watches live, in the browser, with sound.
