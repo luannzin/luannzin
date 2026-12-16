@@ -9,6 +9,7 @@ I also build open source tools for problems I keep running into, and a couple of
 - [Deskline](https://github.com/luannzin/deskline): remote desktop with no server to run. Paste a code, they accept, you see and control their screen.
 - [Sightline](https://github.com/luannzin/sightline): you share your screen and get a link. Whoever opens it watches live, in the browser, with sound.
 - [Hostline](https://github.com/luannzin/hostline): your localhost as a link. Run it with a port, and whoever opens the link gets that port in their browser, straight from your machine.
+- [Slideline](https://github.com/luannzin/slideline): drop a deck and it's on screen, full screen. Open its link on your phone, and that's your clicker.
 - [echo](https://github.com/luannzin/echo): the note taker that learns with you.
 - [better-intl](https://github.com/luannzin/better-intl): typed, file-based i18n for Next.js.
 - [PartyLine](https://github.com/luannzin/partyline): a party game show in your terminal. Friends join over LAN or the internet with an invite code.
