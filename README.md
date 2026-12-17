@@ -12,6 +12,7 @@ I also build open source tools for problems I keep running into, and a couple of
 - [Slideline](https://github.com/luannzin/slideline): drop a deck and it's on screen, full screen. Open its link on your phone, and that's your clicker.
 - [echo](https://github.com/luannzin/echo): the note taker that learns with you.
 - [better-intl](https://github.com/luannzin/better-intl): typed, file-based i18n for Next.js.
+- [airtime](https://github.com/luannzin/airtime): an MCP server that lets Claude run your YouTube channel. It uploads, schedules and edits your videos, and the sign-in stays on your machine.
 - [PartyLine](https://github.com/luannzin/partyline): a party game show in your terminal. Friends join over LAN or the internet with an invite code.
 - [LanPet](https://github.com/luannzin/lanpet): a pixel pet that lives on your desktop and meets your coworkers' pets over the LAN.
 
