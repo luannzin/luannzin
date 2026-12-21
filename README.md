@@ -16,6 +16,8 @@ I also build open source tools for problems I keep running into, and a couple of
 - [PartyLine](https://github.com/luannzin/partyline): a party game show in your terminal. Friends join over LAN or the internet with an invite code.
 - [LanPet](https://github.com/luannzin/lanpet): a pixel pet that lives on your desktop and meets your coworkers' pets over the LAN.
 
+The little squares further down this page are my 2026. I made [GitHub Wrapped](https://github.com/luannzin/github-wrapped-2026) to play them as a story: [play my 2026](https://gh-wrapped-2026.vercel.app/luannzin), or [play yours](https://gh-wrapped-2026.vercel.app) with just your handle.
+
 Writing: [Your screen as a link](https://www.luannzin.com/writing/your-screen-as-a-link) · [No server to run](https://www.luannzin.com/writing/no-server-to-run) · [Frame by frame](https://www.luannzin.com/writing/frame-by-frame) · [Art from a seed](https://www.luannzin.com/writing/art-from-a-seed)
 
 The landscape on top grows from a random seed, with the same code that draws the pictures on my posts.
